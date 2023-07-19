@@ -15,13 +15,15 @@ Requires API KEY
 | delivery_date | string | po number from customer             | Required         |
 | delivery_date | string | po number from customer             | Required         |
 ### _Example Request_
-```{
+```
+{
   "api_key":"XXXXXXXXXXX",
   "order_no":"XXXXXXXXXXX",
   "reference":"XXXXXXXXXXX",
   "delivery_date":"XXXXXXXXXXX",
   "customer":["customer"]
-}```
+}
+```
 ### Response Parameters
 | Parameter     | Type   | Description                  | Requirement Type |
 | ------------- | ------ | ---------------------------- | ---------------- |
