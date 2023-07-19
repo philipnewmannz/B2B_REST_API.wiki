@@ -5,8 +5,15 @@ Requires API KEY
 ### URL
 `POST /api/v1/CreatePO`
 ### Request Form Data
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-
+| Parameter     | Type   | Description                  | Requirement Type |
+| ------------- | ------ | ---------------------------- | ---------------- |
+| api_key       | string | api_key issued by vendor     | Required         |
+| po_no         | string | po number from customer      | Required         |
+_### Example Request_
+`            `
+### Response Parameters
+| Parameter     | Type   | Description                  | Requirement Type |
+| ------------- | ------ | ---------------------------- | ---------------- |
+| api_key       | string | api_key issued by vendor     | Required         |
+| po_no         | string | po number from customer      | Required         |
+_### Example Response_
