@@ -18,9 +18,9 @@ Requires API KEY
 ```
 {
   "api_key":"XXXXXXXXXXX",
-  "order_no":"XXXXXXXXXXX",
-  "reference":"XXXXXXXXXXX",
-  "delivery_date":"XXXXXXXXXXX",
+  "order_no":"123456789",
+  "reference":"Website Order",
+  "delivery_date":"2023-07-10 10:00:00",
   "customer":["customer"]
 }
 ```
