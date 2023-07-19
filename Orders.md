@@ -21,16 +21,18 @@ Requires API KEY
 "order_no":"123456",
 "reference":"Website Order",
 "delivery_date":"2023-07-10 10:00:00",
-"customer":{
-     "customer_no":"WEB5666",
-     "customer_san":"25412566",
-     "customer_ref":"Tear Two"
-     },
-"prepayment":{
-     "pay_type":"VISA",
-     "pay_value":"100.00",
-     "pay_ref":"9837498327423-3242342-234234-234"
-     }
+"customer":
+   {
+   "customer_no":"WEB5666",
+   "customer_san":"25412566",
+   "customer_ref":"Tear Two"
+   },
+"prepayment":
+   {
+   "pay_type":"VISA",
+   "pay_value":"100.00",
+   "pay_ref":"9837498327423-3242342-234234-234"
+   }
 }
 ```
 ### Response Parameters
