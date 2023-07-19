@@ -28,11 +28,30 @@ Requires API KEY
    "customer_ref":"Tear Two"
    },
 "prepayment":
+  {
+  "pay_type":"VISA",
+  "pay_value":"100.00",
+  "pay_ref":"9837498327423-3242342-234234-234"
+  },
+"supplier_no":"87865",
+"freight_no":"2344",
+"freight_value":"25.00",
+"stock_point":"Auckland",
+"head_note":"",
+"tail_note":"",
+"internal_note":"",
+"detail":[
    {
-   "pay_type":"VISA",
-   "pay_value":"100.00",
-   "pay_ref":"9837498327423-3242342-234234-234"
+   "line_no":"1",
+   "product_id":"123456",
+   "barcode":"9837498327423",
+   "description":"The little toy box.",
+   "quantity":"10",
+   "unit_price":"100.00",
+   "discount_pc":"12",
+   "line_note":"This is a line note"
    }
+  ]
 }
 ```
 ### Response Parameters
