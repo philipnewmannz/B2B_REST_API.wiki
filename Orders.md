@@ -9,11 +9,12 @@ Requires API KEY
 | ------------- | ------ | ---------------------------- | ---------------- |
 | api_key       | string | api_key issued by vendor     | Required         |
 | po_no         | string | po number from customer      | Required         |
-_### Example Request_
+
+### _Example Request_
 `            `
 ### Response Parameters
 | Parameter     | Type   | Description                  | Requirement Type |
 | ------------- | ------ | ---------------------------- | ---------------- |
 | api_key       | string | api_key issued by vendor     | Required         |
 | po_no         | string | po number from customer      | Required         |
-_### Example Response_
+### _Example Response_
