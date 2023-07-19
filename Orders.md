@@ -12,8 +12,8 @@ Requires API KEY
 | reference     | string | reference number                    | Optional         |
 | delivery_date | string | date to deliver if not immediately. | Required         |
 | customer      | array  | array with customer details         | Required         |
-| delivery_date | string | po number from customer             | Required         |
-| delivery_date | string | po number from customer             | Required         |
+| prepayment    | array  | array with payment details          | Required         |
+| supplier      | string | supplier ref                        | Required         |
 ### _Example Request_
 ```
 {
