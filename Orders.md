@@ -57,8 +57,10 @@ Requires API KEY
 ### Response Parameters
 | Parameter     | Type   | Description                  | Requirement Type |
 | ------------- | ------ | ---------------------------- | ---------------- |
-| api_key       | string | api_key issued by vendor     | Required         |
-| po_no         | string | po number from customer      | Required         |
+| tx_no | string | transaction number or unique code issued by vendor   | Required         |
+| status | string | plane text status [SUCCESS,FAIL,ERROR]      | Required         |
+| code | string | http code for the tx      | Required         |
+| rx_api | string | API url to request more information about this tx  | Required         |
 ### _Example Response_
 ```
 {
