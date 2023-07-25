@@ -60,7 +60,7 @@ Requires API KEY
 | tx_no | string | transaction number or unique code issued by vendor   | Required         |
 | status | string | plane text status [SUCCESS,FAIL,ERROR]      | Required         |
 | code | string | http code for the tx      | Required         |
-| rx_api | string | API url to request more information about this tx  | Required         |
+| rx_api | string | API url to send future updates to  | Required         |
 ### _Example Response_
 ```
 {
