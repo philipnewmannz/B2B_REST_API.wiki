@@ -10,7 +10,7 @@ Requires API KEY
 | api_key       | string | api_key issued by vendor            | Required         |
 | order_no      | string | order number                        | Required         |
 | reference     | string | reference number                    | Optional         |
-| delivery_date | string | date to deliver if not immediately. | Required         |
+| delivery_date | string | date to deliver if not immediately. | Optional         |
 | customer      | array  | array with customer details         | Required         |
 | prepayment    | array  | array with payment details          | Required         |
 | supplier      | string | supplier ref                        | Required         |
