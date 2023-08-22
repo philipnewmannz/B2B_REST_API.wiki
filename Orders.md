@@ -1,9 +1,9 @@
-## Create PO
-Creates PO based on provided prams.
+## Create Order
+The details that will need to be transmitted to create an order.
 ### Authentication
-Requires API KEY
+Requires API KEY via POST or within the JSON Code.
 ### URL
-`POST /api/v1/CreatePO`
+`POST /api/v1/Order`
 ### Request Form Data
 | Parameter     | Type   | Description                         | Requirement Type |
 | ------------- | ------ | ----------------------------        | ---------------- |
