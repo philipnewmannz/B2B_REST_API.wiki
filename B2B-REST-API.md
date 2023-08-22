@@ -1,4 +1,4 @@
-# Welcome to the B2B_REST_API wiki!
+# Welcome!
 
 This is a small standard that has been devised for B2B REST transactions.
 
