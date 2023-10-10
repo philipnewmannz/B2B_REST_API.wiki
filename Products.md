@@ -1,9 +1,9 @@
 ## Create
-The details that will need to be transmitted to create or update an order.
+The details that will need to be transmitted to create or update a product.
 ### Authentication
 Requires API KEY within the JSON Code.
 ### URL
-`POST /api/v1/Order`
+`POST /api/v1/Product/{Product_ID}`
 ### Request Form Data
 | Parameter     | Type   | Description                         | Requirement Type |
 | ------------- | ------ | ----------------------------        | ---------------- |
